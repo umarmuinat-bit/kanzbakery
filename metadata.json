@@ -1,0 +1,6 @@
+{
+  "name": "Kanz Bakery",
+  "description": "Artisanal Bakery & Catering web app featuring menu browsing, item rating, bulk order & catering scheduling, and full English & Arabic (RTL) support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
